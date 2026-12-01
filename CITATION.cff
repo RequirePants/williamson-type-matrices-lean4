@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Williamson-Type Matrices of Orders 77, 151, and 247 & Lean 4 Structural Library"
+message: "If you use these witnesses, verifier, or Lean 4 formalizations, please cite this repository."
+type: software
+date-released: "2026-12-01"
+authors:
+  - alias: "RequirePants"
+    name: "RequirePants"
+keywords:
+  - Hadamard matrices
+  - Williamson-type matrices
+  - Near-Williamson matrices
+  - Butson Hadamard matrices
+  - Goethals-Seidel array
+  - Lean 4
+  - combinatorics
+license: MIT
